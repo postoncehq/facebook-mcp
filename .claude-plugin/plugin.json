@@ -1,6 +1,6 @@
 {
   "name": "postonce-facebook",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Facebook MCP server and skills: write, publish and schedule Facebook Page posts, photos and Reels through Facebook's official API, via PostOnce.",
   "author": {
     "name": "PostOnce",

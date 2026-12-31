@@ -45,7 +45,7 @@ Full setup guide with examples: [postonce.to/mcp/facebook](https://postonce.to/m
 | See views, likes, comments, shares and saves for your posts | `get_analytics`, `get_post_analytics` |
 | Post the same thing to Facebook and other platforms | Add more targets to `create_post` (Instagram, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky) |
 
-Not supported: personal profiles, Groups, Facebook Stories, regular (non-Reel) video posts, mixing photos and video in one post, reading or replying to comments, Messenger, and editing or deleting posts after they're published. Links in the post text use Facebook's own link preview.
+Not supported: personal profiles, Groups, regular (non-Reel) video posts, mixing photos and video in one post, reading or replying to comments, Messenger, and editing or deleting posts after they're published. Links in the post text use Facebook's own link preview.
 
 ## What the server's tools can do
 

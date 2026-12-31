@@ -8,7 +8,7 @@ metadata:
 
 # Facebook content calendar
 
-Plan native Facebook Page posts, not copies of another platform's captions. This server posts to Pages only (no personal profiles, Groups or Stories).
+Plan native Facebook Page posts, not copies of another platform's captions. This server posts to Pages only (no personal profiles or Groups).
 
 ## Inputs
 
